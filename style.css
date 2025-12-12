@@ -1,0 +1,261 @@
+/* Basic Reset for CSS */
+
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+/* Remove default margin */
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote,
+dl,
+dd {
+  margin: 0;
+}
+
+/* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
+ul[role="list"],
+ol[role="list"] {
+  list-style: none;
+  padding: 0;
+}
+
+/* Set core root defaults */
+html:focus-within {
+  scroll-behavior: smooth;
+}
+
+html {
+  font-size: 62.5%;
+}
+/* Set core body defaults */
+body {
+  min-height: 100vh;
+  text-rendering: optimizeSpeed;
+  letter-spacing: -0.01em;
+  font-family: "Noto Sans", sans-serif;
+  background: linear-gradient(180deg, #040918 0%, #091540 100%);
+  padding: 0 8.4rem;
+}
+
+/* Make images easier to work with */
+img,
+picture {
+  max-width: 100%;
+  display: block;
+}
+
+/* Inherit fonts for inputs and buttons */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+body.light-mode {
+  background: linear-gradient(180deg, #ebf2fc 0%, #eef8f9 100%);
+}
+.main-body {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 1440px;
+}
+.header {
+  display: flex;
+  background-color: #2f364bff;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  margin-top: 3rem;
+  border-radius: 18px;
+  margin-bottom: 4.8rem;
+}
+.header.light-mode {
+  background-color: #fbfdfeff;
+}
+
+.hidden {
+  display: none;
+}
+.darklight-logo {
+  width: 3.6rem;
+  height: 3.6rem;
+  background-color: #474a54;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  /* padding: 0; remove the padding */
+}
+
+.darklight-logo img {
+  position: absolute;
+  width: 70%;
+  height: 70%;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+.darklight-logo.light-mode {
+  background-color: #edededff;
+}
+.mode--1 {
+  /* display: block; */
+  filter: invert(50%) sepia(100%) saturate(2000%) hue-rotate(180deg);
+}
+
+.extension-list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.extension-head-name {
+  color: #edededff;
+  font-size: 2.4rem;
+  font-weight: 600;
+}
+.extension-head-name.light-mode {
+  color: #09153eff;
+}
+.states {
+  display: flex;
+  align-items: center;
+  color: #edededff;
+}
+.states p {
+  font-size: 1.8rem;
+  background-color: #474a54;
+  margin: 1.2rem;
+  padding: 1rem 1.6rem;
+  border-radius: 2.4rem;
+  cursor: pointer;
+}
+.states p.light-mode {
+  background-color: #fbfdfeff;
+  color: #091540;
+}
+.states p:hover {
+  background-color: #de473fff;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+.extension-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(28rem, 1fr));
+  gap: 1.2rem;
+}
+
+.extension {
+  background-color: #212636ff;
+  border-radius: 9px;
+  padding: 1.2rem;
+}
+.extension.light-mode {
+  background-color: #fbfdfeff;
+}
+.extension-name {
+  color: #edededff;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.extension-description {
+  color: #edededff;
+  font-weight: 300;
+  font-size: 1.4rem;
+  line-height: 1.5;
+}
+
+.extension-desc {
+  display: flex;
+  /* align-items: center; */
+  margin-bottom: 4.8rem;
+}
+.extension-desc img {
+  width: 4rem;
+  height: 4rem;
+  margin-right: 1.2rem;
+  object-fit: contain;
+}
+.extension-desc-head {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.extension-name.light-mode,
+.extension-description.light-mode,
+.remove-text.light-mode {
+  color: #091540;
+}
+.extension-cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.remove-text {
+  color: #edededff;
+  border: 1px solid white;
+  padding: 1rem 2rem;
+  border-radius: 20px;
+}
+.remove-text:hover {
+  color: #09153eff;
+  background-color: #edededff;
+  font-weight: 500;
+}
+.remove-text.light-mode:hover {
+  background-color: #091540;
+  color: #edededff;
+}
+.remove-btn {
+  cursor: pointer;
+  width: 3.6rem;
+  height: 2.4rem;
+  border-radius: 14px;
+  border: none;
+  background-color: #de473fff;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.toggle-btn-on {
+  top: 10%;
+  right: 0.2rem;
+  background-color: #edededff;
+  height: 1.8rem;
+  width: 1.8rem;
+  border-radius: 50%;
+}
+
+.toggle-btn-off {
+  top: 10%;
+  left: 0.2rem;
+  background-color: #edededff;
+  height: 1.8rem;
+  width: 1.8rem;
+  border-radius: 50%;
+}
+.toggle-btn-off,
+.toggle-btn-on {
+  position: absolute;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: #3e52a3;
+}

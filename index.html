@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Frontend Mentor | Browser extensions manager UI</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  </head>
+  <body class="">
+    <section class="main-body">
+      <div class="header">
+        <img src="./assets/images/logo.svg" alt="Extensions Logo" />
+        <div class="darklight-logo">
+          <img
+            src="./assets/images/icon-sun.svg"
+            alt="light-mode button"
+            class="mode--1 hidden"
+          />
+          <img
+            src="./assets/images/icon-moon.svg"
+            alt="dark-mode button"
+            class="mode--2"
+          />
+        </div>
+      </div>
+
+      <div class="extension-list">
+        <p class="extension-head-name">Extensions List</p>
+        <div class="states">
+          <p class="" data-state="4">All</p>
+          <p class="" data-state="3">Active</p>
+          <p class="" data-state="2">Inactive</p>
+        </div>
+      </div>
+
+      <div class="extension-grid">
+        <div class="extension ex1">
+          <div class="extension-desc">
+            <img
+              src="./assets/images/logo-devlens.svg"
+              alt="devlens extension icon"
+            />
+            <div class="extension-desc-head">
+              <p class="extension-name">DevLens</p>
+              <p class="extension-description">
+                Quickly inspect page layouts and visualize element boundaries.
+              </p>
+            </div>
+          </div>
+          <div class="extension-cta">
+            <p class="remove-text">Remove</p>
+            <button class="remove-btn">
+              <div class="toggle-btn-on"></div>
+              <div class="toggle-btn-off hidden"></div>
+            </button>
+          </div>
+        </div>
+        <div class="extension ex2">
+          <div class="extension-desc">
+            <img
+              src="./assets/images/logo-style-spy.svg"
+              alt="StyleSpy extension icon"
+            />
+            <div class="extension-desc-head">
+              <p class="extension-name">StyleSpy</p>
+              <p class="extension-description">
+                Instantly analyze and copy CSS from any webpage element.
+              </p>
+            </div>
+          </div>
+          <div class="extension-cta">
+            <p class="remove-text">Remove</p>
+            <button class="remove-btn">
+              <div class="toggle-btn-on"></div>
+              <div class="toggle-btn-off hidden"></div>
+            </button>
+          </div>
+        </div>
+        <div class="extension ex3">
+          <div class="extension-desc">
+            <img
+              src="./assets/images/logo-speed-boost.svg"
+              alt="SpeedBoost extension icon"
+            />
+            <div class="extension-desc-head">
+              <p class="extension-name">SpeedBoost</p>
+              <p class="extension-description">
+                Optimizes browser resource usage to accelerate page loading.
+              </p>
+            </div>
+          </div>
+          <div class="extension-cta">
+            <p class="remove-text">Remove</p>
+            <button class="remove-btn">
+              <div class="toggle-btn-on"></div>
+              <div class="toggle-btn-off hidden"></div>
+            </button>
+          </div>
+        </div>
+        <div class="extension ex4">
+          <div class="extension-desc">
+            <img
+              src="./assets/images/logo-json-wizard.svg"
+              alt="JSONWizard Formats extension icon"
+            />
+            <div class="extension-desc-head">
+              <p class="extension-name">JSONWizard</p>
+              <p class="extension-description">
+                Formats, validates, and prettifies JSON responses in-browser.
+              </p>
+            </div>
+          </div>
+          <div class="extension-cta">
+            <p class="remove-text">Remove</p>
+            <button class="remove-btn">
+              <div class="toggle-btn-on"></div>
+              <div class="toggle-btn-off hidden"></div>
+            </button>
+          </div>
+        </div>
+        <div class="extension ex5">
+          <div class="extension-desc">
+            <img
+              src="./assets/images/logo-tab-master-pro.svg"
+              alt="TabMaster Pro extension icon"
+            />
+            <div class="extension-desc-head">
+              <p class="extension-name">TabMaster Pro</p>
+              <p class="extension-description">
+                Organizes browser tabs into groups and sessions.
+              </p>
+            </div>
+          </div>
+          <div class="extension-cta">
+            <p class="remove-text">Remove</p>
+            <button class="remove-btn">
+              <div class="toggle-btn-on"></div>
+              <div class="toggle-btn-off hidden"></div>
+            </button>
+          </div>
+        </div>
+        <div class="extension ex6">
+          <div class="extension-desc">
+            <img
+              src="./assets/images/logo-viewport-buddy.svg"
+              alt="ViewportBuddy extension icon"
+            />
+            <div class="extension-desc-head">
+              <p class="extension-name">ViewportBuddy</p>
+              <p class="extension-description">
+                Simulates various screen resolutions directly within the
+                browser.
+              </p>
+            </div>
+          </div>
+          <div class="extension-cta">
+            <p class="remove-text">Remove</p>
+            <button class="remove-btn">
+              <div class="toggle-btn-on"></div>
+              <div class="toggle-btn-off hidden"></div>
+            </button>
+          </div>
+        </div>
+        <div class="extension ex7">
+          <div class="extension-desc">
+            <img
+              src="./assets/images/logo-markup-notes.svg"
+              alt="Markup Notes extension icon"
+            />
+            <div class="extension-desc-head">
+              <p class="extension-name">Markup Notes</p>
+              <p class="extension-description">
+                annotation and notes directly onto webpages for collaborative
+                debugging.
+              </p>
+            </div>
+          </div>
+          <div class="extension-cta">
+            <p class="remove-text">Remove</p>
+            <button class="remove-btn">
+              <div class="toggle-btn-on"></div>
+              <div class="toggle-btn-off hidden"></div>
+            </button>
+          </div>
+        </div>
+        <div class="extension ex8">
+          <div class="extension-desc">
+            <img
+              src="./assets/images/logo-grid-guides.svg"
+              alt="GridGuides extension icon"
+            />
+            <div class="extension-desc-head">
+              <p class="extension-name">GridGuides</p>
+              <p class="extension-description">
+                Overlay customizable grids and alignment guides on any webpage.
+              </p>
+            </div>
+          </div>
+          <div class="extension-cta">
+            <p class="remove-text">Remove</p>
+            <button class="remove-btn">
+              <div class="toggle-btn-on"></div>
+              <div class="toggle-btn-off hidden"></div>
+            </button>
+          </div>
+        </div>
+        <div class="extension ex9">
+          <div class="extension-desc">
+            <img
+              src="./assets/images/logo-palette-picker.svg"
+              alt="Palette Picker extension icon"
+            />
+            <div class="extension-desc-head">
+              <p class="extension-name">Palette Picker</p>
+              <p class="extension-description">
+                Instantly extracts color palettes from any webpage.
+              </p>
+            </div>
+          </div>
+          <div class="extension-cta">
+            <p class="remove-text">Remove</p>
+            <button class="remove-btn">
+              <div class="toggle-btn-on"></div>
+              <div class="toggle-btn-off hidden"></div>
+            </button>
+          </div>
+        </div>
+        <div class="extension ex10">
+          <div class="extension-desc">
+            <img
+              src="./assets/images/logo-link-checker.svg"
+              alt="LinkChecker extension icon"
+            />
+            <div class="extension-desc-head">
+              <p class="extension-name">LinkChecker</p>
+              <p class="extension-description">
+                Scans and highlights broken links on any page.
+              </p>
+            </div>
+          </div>
+          <div class="extension-cta">
+            <p class="remove-text">Remove</p>
+            <button class="remove-btn">
+              <div class="toggle-btn-on"></div>
+              <div class="toggle-btn-off hidden"></div>
+            </button>
+          </div>
+        </div>
+        <div class="extension ex11">
+          <div class="extension-desc">
+            <img
+              src="./assets/images/logo-dom-snapshot.svg"
+              alt="DOM Snapshot extension icon"
+            />
+            <div class="extension-desc-head">
+              <p class="extension-name">DOM Snapshot</p>
+              <p class="extension-description">
+                Capture and export DOM structures quickly..
+              </p>
+            </div>
+          </div>
+          <div class="extension-cta">
+            <p class="remove-text">Remove</p>
+            <button class="remove-btn">
+              <div class="toggle-btn-on"></div>
+              <div class="toggle-btn-off hidden"></div>
+            </button>
+          </div>
+        </div>
+        <div class="extension ex12">
+          <div class="extension-desc">
+            <img
+              src="./assets/images/logo-console-plus.svg"
+              alt="ConsolePlus extension icon"
+            />
+            <div class="extension-desc-head">
+              <p class="extension-name">ConsolePlus</p>
+              <p class="extension-description">
+                Enhanced developer console with advanced filtering and logging.
+              </p>
+            </div>
+          </div>
+          <div class="extension-cta">
+            <p class="remove-text">Remove</p>
+            <button class="remove-btn">
+              <div class="toggle-btn-on"></div>
+              <div class="toggle-btn-off hidden"></div>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="attribution">
+        Challenge by
+        <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a
+        >. Coded by <a href="#">Your Name Here</a>.
+      </div>
+    </section>
+  </body>
+</html>
