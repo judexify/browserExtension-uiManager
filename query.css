@@ -1,0 +1,66 @@
+/* TABLET (≤ 1024px) */
+
+@media (max-width: 64em) {
+  body {
+    padding: 0 4rem;
+  }
+
+  .extension-grid {
+    grid-template-columns: repeat(auto-fill, minmax(24rem, 1fr));
+  }
+}
+
+/* MOBILE (≤ 768px) */
+
+@media (max-width: 48em) {
+  body {
+    padding: 0 2rem;
+  }
+
+  .header {
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+  }
+
+  .extension-list {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.6rem;
+  }
+
+  .states {
+    flex-wrap: wrap;
+  }
+
+  .states p {
+    font-size: 1.6rem;
+    margin: 0.6rem;
+    padding: 0.8rem 1.4rem;
+  }
+
+  .extension-grid {
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+  }
+
+  .extension-desc {
+    margin-bottom: 3.2rem;
+  }
+}
+
+/* SMALL PHONES (≤ 375px) */
+
+@media (max-width: 23.5em) {
+  .states p {
+    font-size: 1.4rem;
+    padding: 0.6rem 1.2rem;
+  }
+
+  .extension-name {
+    font-size: 1.8rem;
+  }
+
+  .extension-description {
+    font-size: 1.3rem;
+  }
+}

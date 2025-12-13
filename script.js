@@ -52,7 +52,6 @@ function forRadioBtn() {
   // DOM variables
   const remoVeBtn = document.querySelectorAll(".remove-btn");
   const btnBox = document.querySelectorAll(".extension-cta");
-
   const removeBtn = [...remoVeBtn];
 
   function forButtonSwitch(e) {
@@ -61,9 +60,10 @@ function forRadioBtn() {
     const btn = this;
     const btnOff = this.querySelector(".toggle-btn-off");
     const btnOn = this.querySelector(".toggle-btn-on");
-    if (link === attachedLink) return;
+
     if (btnOn.contains(link)) {
-      this.dataset.mode = 1;
+      const card = this.closest(".extension");
+      card.dataset.mode = 1;
       link.classList.add("hidden");
       btnOff.classList.remove("hidden");
       attachedLink.style.backgroundColor = "#474a54";
@@ -71,7 +71,9 @@ function forRadioBtn() {
     if (btnOff.contains(link)) {
       link.classList.add("hidden");
       btnOn.classList.remove("hidden");
-      this.dataset.mode = 0;
+      const card = this.closest(".extension");
+      card.dataset.mode = 0;
+
       attachedLink.style.backgroundColor = "#de473fff";
     }
   }
@@ -86,21 +88,71 @@ forRadioBtn();
 
 // Variables
 const states = document.querySelector(".states");
-const extensionsCard = [];
-for (let i = 1; i <= 12; i++) {
-  const el = document.querySelector(`.ex${i}`);
-  extensionsCard.push(el);
+const remoVeBtn = document.querySelectorAll(".remove-btn");
+const removeBtn = [...remoVeBtn];
+const extensionCards = document.querySelectorAll(".extension");
+const extensionGrid = document.querySelector(".extension-grid");
+
+function forAllState(e) {
+  const link = e.target;
+  // extensionGrid.innerHTML = "";
+  extensionCards.forEach((card) => extensionGrid.append(card));
 }
-let active = [];
-let inactive = [];
+
+function forActive(e) {
+  const link = e.target;
+
+  const activeCards = [...extensionCards].filter(
+    (extCard) => Number(extCard.dataset.mode) === 0
+  );
+
+  // display the cards
+
+  extensionGrid.innerHTML = "";
+
+  activeCards.forEach((card) => {
+    extensionGrid.append(card);
+  });
+}
+
+function forisInActive(e) {
+  const link = e.target;
+
+  const nonActiveCards = [...extensionCards].filter(
+    (extCard) => Number(extCard.dataset.mode) === 1
+  );
+
+  // display the cards
+
+  extensionGrid.innerHTML = "";
+
+  nonActiveCards.forEach((card) => {
+    extensionGrid.append(card);
+  });
+}
 
 states.addEventListener("click", function (e) {
   const link = e.target;
-  const parentLink = e.currentTarget;
-  const siblings = link.closest(".states").querySelectorAll(".states p");
-  const arraySiblings = [...siblings];
+  const [all, active, inActive] = link
+    .closest(".states")
+    .querySelectorAll(".states p");
 
-  // for active
-  // if active is clicked
-  // then filter off the cards with 1
+  if (link === all) forAllState(e);
+  if (link === active) forActive(e);
+  if (link === inActive) forisInActive(e);
 });
+
+// for remove
+
+function setupRemove() {
+  extensionGrid.addEventListener("click", function (e) {
+    const removeBtn = e.target.closest(".remove-text");
+    if (!removeBtn) return;
+
+    const card = removeBtn.closest(".extension");
+    if (card) {
+      card.remove();
+    }
+  });
+}
+setupRemove();
